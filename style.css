@@ -1,0 +1,28 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+button {
+  width: 100px;
+  height: 100px;
+  font-size: 2rem;
+  border-radius: 0; 
+}
+.shadow-btn:active {
+  box-shadow: 0 0 15px red;
+}
+.shadow-btnn:active {
+  box-shadow: 0 0 15px blue;
+}
+.shadow-TIC:hover {
+  text-shadow: 0 0 15px red;
+}
+.winner-cell {
+  box-shadow: 0 0 20px 5px limegreen;
+}
+.player-x {
+  color: red;
+  text-shadow: 0 0 10px red;
+}
